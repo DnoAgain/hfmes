@@ -1,0 +1,136 @@
+一月 15, 2015 9:48:27 上午 org.apache.catalina.core.AprLifecycleListener init
+信息: The APR based Apache Tomcat Native library which allows optimal performance in production environments was not found on the java.library.path: E:\jre8\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;E:\nodejs\;E:\maven302\bin;C:\Users\Administrator\AppData\Roaming\npm;;e:\apache-ant-1.9.4\bin;F:\Python34;;.
+一月 15, 2015 9:48:27 上午 org.apache.tomcat.util.digester.SetPropertiesRule begin
+警告: [SetPropertiesRule]{Server/Service/Engine/Host/Context} Setting property 'source' to 'org.eclipse.jst.jee.server:emspro' did not find a matching property.
+一月 15, 2015 9:48:27 上午 org.apache.tomcat.util.digester.SetPropertiesRule begin
+警告: [SetPropertiesRule]{Server/Service/Engine/Host/Context} Setting property 'source' to 'org.eclipse.jst.jee.server:ems' did not find a matching property.
+一月 15, 2015 9:48:27 上午 org.apache.coyote.AbstractProtocol init
+信息: Initializing ProtocolHandler ["http-nio-8080"]
+一月 15, 2015 9:48:28 上午 org.apache.tomcat.util.net.NioSelectorPool getSharedSelector
+信息: Using a shared selector for servlet write/read
+一月 15, 2015 9:48:28 上午 org.apache.coyote.AbstractProtocol init
+信息: Initializing ProtocolHandler ["ajp-nio-8009"]
+一月 15, 2015 9:48:28 上午 org.apache.tomcat.util.net.NioSelectorPool getSharedSelector
+信息: Using a shared selector for servlet write/read
+一月 15, 2015 9:48:28 上午 org.apache.catalina.startup.Catalina load
+信息: Initialization processed in 513 ms
+一月 15, 2015 9:48:28 上午 org.apache.catalina.core.StandardService startInternal
+信息: Starting service Catalina
+一月 15, 2015 9:48:28 上午 org.apache.catalina.core.StandardEngine startInternal
+信息: Starting Servlet Engine: Apache Tomcat/8.0.9
+一月 15, 2015 9:48:28 上午 org.apache.catalina.util.SessionIdGenerator createSecureRandom
+信息: Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [140] milliseconds.
+一月 15, 2015 9:48:34 上午 org.apache.catalina.core.ApplicationContext log
+信息: No Spring WebApplicationInitializer types detected on classpath
+一月 15, 2015 9:48:34 上午 org.apache.catalina.core.ApplicationContext log
+信息: Initializing Spring root WebApplicationContext
+一月 15, 2015 9:48:34 上午 org.springframework.web.context.ContextLoader initWebApplicationContext
+信息: Root WebApplicationContext: initialization started
+一月 15, 2015 9:48:34 上午 org.springframework.context.support.AbstractApplicationContext prepareRefresh
+信息: Refreshing Root WebApplicationContext: startup date [Thu Jan 15 09:48:34 CST 2015]; root of context hierarchy
+一月 15, 2015 9:48:35 上午 org.springframework.beans.factory.xml.XmlBeanDefinitionReader loadBeanDefinitions
+信息: Loading XML bean definitions from class path resource [applicationContext.xml]
+09:48:36,394 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - Setting ReconfigureOnChangeFilter scanning period to 50 minutes
+09:48:36,403 |-INFO in ReconfigureOnChangeFilter{invocationCounter=0} - Will scan for changes in [[E:\eclipse42_wk\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\emspro\WEB-INF\classes\logback.xml]] every 3000 seconds. 
+09:48:36,403 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - Adding ReconfigureOnChangeFilter as a turbo filter
+09:48:36,420 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Using current interpretation time, i.e. now, as time reference.
+09:48:36,424 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Adding property to the context with key="bySecond" and value="20150115T094836" to the LOCAL scope
+09:48:36,427 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+09:48:36,439 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [STDOUT]
+09:48:36,474 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+09:48:36,587 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.FileAppender]
+09:48:36,592 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [FILE]
+09:48:36,597 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+09:48:36,599 |-INFO in ch.qos.logback.core.FileAppender[FILE] - File property is set to [g:/temp/logs/myapp_20150115T094836.log]
+09:48:36,614 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+09:48:36,620 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [DAYROLLERFILE]
+09:48:36,704 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy - No compression will be used
+09:48:36,709 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy - Will use the pattern g:/temp/logs/dao_%d{yyyy-MM-dd_HH-mm}.%i.log for the active file
+09:48:36,720 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@3066ff73 - The date pattern is 'yyyy-MM-dd_HH-mm' from file name pattern 'g:/temp/logs/dao_%d{yyyy-MM-dd_HH-mm}.%i.log'.
+09:48:36,720 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@3066ff73 - Roll-over every minute.
+09:48:36,721 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@3066ff73 - Setting initial period to Thu Jan 15 09:47:19 CST 2015
+09:48:36,731 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+09:48:36,739 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[DAYROLLERFILE] - Active log file name: logFile.log
+09:48:36,739 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[DAYROLLERFILE] - File property is set to [logFile.log]
+09:48:36,742 |-INFO in ch.qos.logback.classic.joran.action.LoggerAction - Setting level of logger [controllerLogger] to DEBUG
+09:48:36,743 |-INFO in ch.qos.logback.classic.joran.action.LoggerAction - Setting additivity of logger [controllerLogger] to false
+09:48:36,743 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [FILE] to Logger[controllerLogger]
+09:48:36,746 |-INFO in ch.qos.logback.classic.joran.action.LoggerAction - Setting level of logger [daoLogger] to DEBUG
+09:48:36,746 |-INFO in ch.qos.logback.classic.joran.action.LoggerAction - Setting additivity of logger [daoLogger] to false
+09:48:36,746 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [DAYROLLERFILE] to Logger[daoLogger]
+09:48:36,746 |-INFO in ch.qos.logback.classic.joran.action.RootLoggerAction - Setting level of ROOT logger to ERROR
+09:48:36,749 |-ERROR in ch.qos.logback.core.joran.action.AppenderRefAction - Could not find an appender named [ROLLERFILE]. Did you define it below instead of above in the configuration file?
+09:48:36,749 |-ERROR in ch.qos.logback.core.joran.action.AppenderRefAction - See http://logback.qos.ch/codes.html#appender_order for more details.
+09:48:36,749 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - End of configuration.
+09:48:36,752 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@677799fb - Registering current configuration as safe fallback point
+09:48:42,134 |-INFO in c.q.l.co.rolling.helper.RenameUtil - Renaming file [logFile.log] to [g:\temp\logs\dao_2015-01-15_09-47.0.log]
+09:48:42,136 |-INFO in ch.qos.logback.core.rolling.helper.SizeAndTimeBasedArchiveRemover@674a0e12 - first clean up after appender initialization
+09:48:42,136 |-INFO in ch.qos.logback.core.rolling.helper.SizeAndTimeBasedArchiveRemover@674a0e12 - periodsElapsed = 336
+一月 15, 2015 9:48:42 上午 org.springframework.orm.hibernate4.HibernateTransactionManager afterPropertiesSet
+信息: Using DataSource [{
+	CreateTime:"2015-01-15 09:48:36",
+	ActiveCount:0,
+	PoolingCount:3,
+	CreateCount:3,
+	DestroyCount:0,
+	CloseCount:1,
+	ConnectCount:1,
+	Connections:[
+		{ID:288124522, ConnectTime:"2015-01-15 09:48:37", UseCount:0, LastActiveTime:"2015-01-15 09:48:37"},
+		{ID:299480482, ConnectTime:"2015-01-15 09:48:37", UseCount:0, LastActiveTime:"2015-01-15 09:48:37"},
+		{ID:1464543228, ConnectTime:"2015-01-15 09:48:37", UseCount:1, LastActiveTime:"2015-01-15 09:48:39"}
+	]
+}] of Hibernate SessionFactory for HibernateTransactionManager
+一月 15, 2015 9:48:42 上午 org.springframework.web.context.ContextLoader initWebApplicationContext
+信息: Root WebApplicationContext: initialization completed in 8030 ms
+一月 15, 2015 9:48:42 上午 org.apache.catalina.core.ApplicationContext log
+信息: Initializing Spring FrameworkServlet 'springmvc'
+一月 15, 2015 9:48:42 上午 org.springframework.web.servlet.FrameworkServlet initServletBean
+信息: FrameworkServlet 'springmvc': initialization started
+一月 15, 2015 9:48:42 上午 org.springframework.context.support.AbstractApplicationContext prepareRefresh
+信息: Refreshing WebApplicationContext for namespace 'springmvc-servlet': startup date [Thu Jan 15 09:48:42 CST 2015]; parent: Root WebApplicationContext
+一月 15, 2015 9:48:42 上午 org.springframework.beans.factory.xml.XmlBeanDefinitionReader loadBeanDefinitions
+信息: Loading XML bean definitions from ServletContext resource [/WEB-INF/springmvc-servlet.xml]
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/admin/login.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public org.springframework.web.servlet.ModelAndView com.proiot.security.controller.LoginController.loginPage()
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/admin/loginoff.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public org.springframework.web.servlet.ModelAndView com.proiot.security.controller.LoginController.loginoffPage(javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/admin/loginCheck.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public org.springframework.web.servlet.ModelAndView com.proiot.security.controller.LoginController.loginCheck(com.proiot.security.domain.User,org.springframework.validation.BindingResult,javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/admin/registerUser.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public org.springframework.web.servlet.ModelAndView com.proiot.security.controller.LoginController.registerUser(com.proiot.security.domain.User,org.springframework.validation.BindingResult,javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/basdict/start.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public java.lang.String com.proiot.bas.controller.BasDictController.startPage()
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/basdict/searchDataTypes.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public java.lang.String com.proiot.bas.controller.BasDictController.searchDataType(javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/basdict/ajaxSearchDataTypes.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public com.proiot.utils.spring.PaginationSupport com.proiot.bas.controller.BasDictController.ajaxSearchDataType(javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/basdict/ajaxDeleteDataTypes.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public java.lang.String com.proiot.bas.controller.BasDictController.ajaxDeleteDataType(javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/basdict/ajaxUpdateDataTypeCell.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public java.lang.String com.proiot.bas.controller.BasDictController.ajaxUpdateDataTypeCell(javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/basdict/ajaxUpdateDataType.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public java.lang.String com.proiot.bas.controller.BasDictController.ajaxUpdateDataType(javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter initControllerAdviceCache
+信息: Looking for @ControllerAdvice: WebApplicationContext for namespace 'springmvc-servlet': startup date [Thu Jan 15 09:48:42 CST 2015]; parent: Root WebApplicationContext
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter initControllerAdviceCache
+信息: Looking for @ControllerAdvice: WebApplicationContext for namespace 'springmvc-servlet': startup date [Thu Jan 15 09:48:42 CST 2015]; parent: Root WebApplicationContext
+一月 15, 2015 9:48:43 上午 org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver initExceptionHandlerAdviceCache
+信息: Detected @ExceptionHandler methods in loginControllerAdvice
+一月 15, 2015 9:48:44 上午 org.springframework.web.servlet.FrameworkServlet initServletBean
+信息: FrameworkServlet 'springmvc': initialization completed in 1316 ms
+一月 15, 2015 9:48:52 上午 org.apache.catalina.core.ApplicationContext log
+信息: No Spring WebApplicationInitializer types detected on classpath
+一月 15, 2015 9:48:52 上午 org.apache.catalina.core.ApplicationContext log
+信息: Initializing Spring root WebApplicationContext
+2015-01-15 09:48:57,590 [localhost-startStop-1] WARN  [net.sf.ehcache.DiskStorePathManager] - diskStorePath 'C:\Users\ADMINI~1\AppData\Local\Temp\ems\ehcache\hibernate' is already used by an existing CacheManager either in the same VM or in a different process.
+The diskStore path for this CacheManager will be set to C:\Users\ADMINI~1\AppData\Local\Temp\ems\ehcache\hibernate\ehcache_auto_created4674857579505323738diskstore.
+To avoid this warning consider using the CacheManager factory methods to create a singleton CacheManager or specifying a separate ehcache configuration (ehcache.xml) for each CacheManager instance.
+一月 15, 2015 9:49:00 上午 org.apache.catalina.core.ApplicationContext log
+信息: Initializing Spring FrameworkServlet 'springServlet'
+一月 15, 2015 9:49:05 上午 org.apache.coyote.AbstractProtocol start
+信息: Starting ProtocolHandler ["http-nio-8080"]
+一月 15, 2015 9:49:05 上午 org.apache.coyote.AbstractProtocol start
+信息: Starting ProtocolHandler ["ajp-nio-8009"]
+一月 15, 2015 9:49:05 上午 org.apache.catalina.startup.Catalina start
+信息: Server startup in 37803 ms

@@ -1,0 +1,105 @@
+{
+  "securityday": 120,  
+  "peopleneed": 20,    
+  "peopleactual": 19,  
+  "weekProducts": [    
+    {
+      "code": "001",
+      "wbs": "WBS20240601",
+      "nameCn": "客户A",
+      "planQty": 100,
+      "completeQty": 80
+    },
+    {
+      "code": "002",
+      "wbs": "WBS20240602",
+      "nameCn": "客户B",
+      "planQty": 150,
+      "completeQty": 120
+    },
+    {
+      "code": "003",
+      "wbs": "WBS20240603",
+      "nameCn": "客户C",
+      "planQty": 200,
+      "completeQty": 180
+    }
+  ],
+  "monthDatasList": [  
+    { "name": "1月", "completeQty": 100, "planQty": 120 },
+    { "name": "2月", "completeQty": 110, "planQty": 130 },
+    { "name": "3月", "completeQty": 120, "planQty": 140 },
+    { "name": "4月", "completeQty": 130, "planQty": 150 },
+    { "name": "5月", "completeQty": 140, "planQty": 160 },
+    { "name": "6月", "completeQty": 150, "planQty": 170 },
+    { "name": "7月", "completeQty": 160, "planQty": 180 },
+    { "name": "8月", "completeQty": 170, "planQty": 190 },
+    { "name": "9月", "completeQty": 180, "planQty": 200 },
+    { "name": "10月", "completeQty": 190, "planQty": 210 },
+    { "name": "11月", "completeQty": 200, "planQty": 220 },
+    { "name": "12月", "completeQty": 210, "planQty": 230 }
+  ],
+  "qcPassed": 95,      
+  "qcFailed": 5,       
+  "qcInspections": [   
+    { "name": "外观", "number": 5 },
+    { "name": "尺寸", "number": 3 },
+    { "name": "功能", "number": 2 },
+    { "name": "包装", "number": 1 },
+    { "name": "标识", "number": 1 }
+  ],
+  "deviceTotalQty": 20,
+  "deviceWorkingQty": 15,
+  "deviceIdleQty": 3,
+  "deviceFaultQty": 2,
+  "deviceStatusTrend": [
+    { "time": "00:00", "working": 12, "idle": 5, "fault": 3 },
+    { "time": "01:00", "working": 13, "idle": 4, "fault": 3 },
+    { "time": "02:00", "working": 14, "idle": 3, "fault": 3 },
+    { "time": "03:00", "working": 15, "idle": 2, "fault": 3 },
+    { "time": "04:00", "working": 16, "idle": 1, "fault": 3 },
+    { "time": "05:00", "working": 17, "idle": 0, "fault": 3 },
+    { "time": "06:00", "working": 18, "idle": 0, "fault": 2 },
+    { "time": "07:00", "working": 19, "idle": 0, "fault": 1 },
+    { "time": "08:00", "working": 20, "idle": 0, "fault": 0 },
+    { "time": "09:00", "working": 19, "idle": 1, "fault": 0 },
+    { "time": "10:00", "working": 18, "idle": 2, "fault": 0 },
+    { "time": "11:00", "working": 17, "idle": 3, "fault": 0 },
+    { "time": "12:00", "working": 16, "idle": 4, "fault": 0 },
+    { "time": "13:00", "working": 15, "idle": 5, "fault": 0 },
+    { "time": "14:00", "working": 14, "idle": 6, "fault": 0 },
+    { "time": "15:00", "working": 13, "idle": 7, "fault": 0 },
+    { "time": "16:00", "working": 12, "idle": 8, "fault": 0 },
+    { "time": "17:00", "working": 11, "idle": 9, "fault": 0 },
+    { "time": "18:00", "working": 10, "idle": 10, "fault": 0 },
+    { "time": "19:00", "working": 9, "idle": 11, "fault": 0 },
+    { "time": "20:00", "working": 8, "idle": 12, "fault": 0 },
+    { "time": "21:00", "working": 7, "idle": 13, "fault": 0 },
+    { "time": "22:00", "working": 6, "idle": 14, "fault": 0 },
+    { "time": "23:00", "working": 5, "idle": 15, "fault": 0 }
+  ],
+  "deviceStatus": {   
+    "total": 20,
+    "working": 15,
+    "idle": 3,
+    "alarm": 2
+  },
+  "chanxianPlanCompleteList": [ 
+    { "plan": 30, "complete": 28 },  
+    { "plan": 25, "complete": 22 },  
+    { "plan": 40, "complete": 38 },  
+    { "plan": 35, "complete": 33 }   
+  ],
+  "planCompleteList": [  
+    { "name": "产品A", "value": 10 },
+    { "name": "产品B", "value": 12 },
+    { "name": "产品C", "value": 15 },
+    { "name": "产品D", "value": 8 },
+    { "name": "产品E", "value": 20 }
+  ],
+  "productCompleteToday": 85,    
+  "productPlanToday": 100,       
+  "productStartToday": 50,       
+  "productOfflineToday": 45,     
+  "productOnlineToday": 30       
+}

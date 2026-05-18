@@ -1,0 +1,509 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+@font-face {
+	font-family: electronicFont;
+	src: url(../font/DS-DIGIT.TTF);
+}
+
+li {
+	list-style: none;
+}
+
+html, body {
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background: url(../images/bg.jpg) no-repeat top center;
+	background-size: cover;
+	line-height: 1.15;
+}
+
+header {
+	position: relative;
+	height: 1.25rem;
+	background: url(../images/head_bg.png) no-repeat;
+	background-size: 100% 100%;
+}
+
+header h1 {
+	font-size: 0.375rem;
+	color: white;
+	text-align: center;
+	line-height: 1rem;
+}
+
+header .showTime {
+	position: absolute;
+	top: 0;
+	right: 0.375rem;
+	color: aliceblue;
+	line-height: 0.9375rem;
+	font-size: 0.25rem;
+}
+
+header .logo {
+	position: absolute;
+	top: 0;
+	left: 0.125rem;
+	height: 1.25rem;
+}
+
+header .logo img {
+	position: absolute;
+	top: 0.125rem;
+	height: 0.625rem;
+}
+
+header .fulllook {
+	position: absolute;
+	top: 0.75rem;
+	left: 0.125rem;
+	color: #09123B;
+	line-height: 0.9375rem;
+	font-size: 0.25rem;
+}
+
+.mainbox {
+	display: flex;
+	/* width: 98%; */
+	min-width: 1024px;
+	max-width: 1920px;
+	margin: 0 auto;
+	padding: 0.125rem 0.125rem 0;
+	max-width: 1920px;
+}
+
+.mainbox .colum {
+	flex: 4;
+}
+
+.mainbox .colum:nth-child(2) {
+	flex: 6;
+	margin: 0 0.125rem 0.1875rem;
+}
+
+.mainbox .panel {
+	position: relative;
+	height: 5.375rem;
+	/* height: 7.3125rem; */
+	/* padding: 0 0.1875rem 0.5rem; */
+	padding: 0 0.1875rem 0.2rem;
+	margin-bottom: 0.1875rem;
+	border: 1px solid rgba(25, 186, 139, 0.17);
+	background: url(../images/line.png) rgba(255, 255, 255, 0.03);
+}
+
+.mainbox .panel::before {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 10px;
+	height: 10px;
+	border-left: 2px solid #02a6b5;
+	border-top: 2px solid #02a6b5;
+	content: '';
+}
+
+.mainbox .panel::after {
+	position: absolute;
+	top: 0;
+	right: 0;
+	width: 10px;
+	height: 10px;
+	border-right: 2px solid #02a6b5;
+	border-top: 2px solid #02a6b5;
+	content: '';
+}
+
+.mainbox .panel .panel-footer {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+}
+
+.mainbox .panel .panel-footer::before {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 10px;
+	height: 10px;
+	border-left: 2px solid #02a6b5;
+	border-bottom: 2px solid #02a6b5;
+	content: '';
+}
+
+.mainbox .panel .panel-footer::after {
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	width: 10px;
+	height: 10px;
+	border-right: 2px solid #02a6b5;
+	border-bottom: 2px solid #02a6b5;
+	content: '';
+}
+
+.mainbox .panel h2 {
+	height: 0.6rem;
+	color: #fff;
+	line-height: 0.6rem;
+	text-align: center;
+	font-size: 0.25rem;
+	font-weight: 400;
+}
+
+.mainbox .maintable {
+	position: relative;
+	 height: 5.56875rem; 
+	/* height: 11.8125rem; */
+	/* height: 15.1125rem; */
+	overflow: hidden;
+	border: 1px solid rgba(25, 186, 139, 0.17);
+}
+
+.mainbox .maintableAlarm {
+	position: relative;
+	 height: 5.39375rem; 
+	overflow: hidden;
+	border: 1px solid rgba(25, 186, 139, 0.17);
+}
+
+.mainbox .maintable h2 {
+	height: 0.6rem;
+	color: #fff;
+	line-height: 0.6rem;
+	text-align: center;
+	font-size: 0.3rem;
+	font-weight: 400;
+	margin-bottom: 0.0625rem;
+}
+
+.mainbox .maintableAlarm h2 {
+	height: 0.6rem;
+	color: #fff;
+	line-height: 0.6rem;
+	text-align: center;
+	font-size: 0.3rem;
+	font-weight: 400;
+	margin-bottom: 0.0625rem;
+}
+
+.mainbox .maintable::before {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 10px;
+	height: 10px;
+	border-left: 2px solid #02a6b5;
+	border-top: 2px solid #02a6b5;
+	content: '';
+}
+
+.mainbox .maintableAlarm::before {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 10px;
+	height: 10px;
+	border-left: 2px solid #02a6b5;
+	border-top: 2px solid #02a6b5;
+	content: '';
+}
+
+.mainbox .maintable::after {
+	position: absolute;
+	top: 0;
+	right: 0;
+	width: 10px;
+	height: 10px;
+	border-right: 2px solid #02a6b5;
+	border-top: 2px solid #02a6b5;
+	content: '';
+}
+
+.mainbox .maintableAlarm::after {
+	position: absolute;
+	top: 0;
+	right: 0;
+	width: 10px;
+	height: 10px;
+	border-right: 2px solid #02a6b5;
+	border-top: 2px solid #02a6b5;
+	content: '';
+}
+
+.mainbox .maintable .maintable-footer {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+}
+
+.mainbox .maintable .maintable-footer::before {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 10px;
+	height: 10px;
+	border-left: 2px solid #02a6b5;
+	border-bottom: 2px solid #02a6b5;
+	content: '';
+}
+
+.mainbox .maintable .maintable-footer::after {
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	width: 10px;
+	height: 10px;
+	border-right: 2px solid #02a6b5;
+	border-bottom: 2px solid #02a6b5;
+	content: '';
+}
+
+.mainbox .maintableAlarm .maintable-footer {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+}
+
+.mainbox .maintableAlarm .maintable-footer::before {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 10px;
+	height: 10px;
+	border-left: 2px solid #02a6b5;
+	border-bottom: 2px solid #02a6b5;
+	content: '';
+}
+
+.mainbox .maintableAlarm .maintable-footer::after {
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	width: 10px;
+	height: 10px;
+	border-right: 2px solid #02a6b5;
+	border-bottom: 2px solid #02a6b5;
+	content: '';
+}
+
+.mainbox .maintable table {
+	width: 100%;
+	table-layout: fixed;
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+.mainbox .maintableAlarm table {
+	width: 100%;
+	table-layout: fixed;
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+.mainbox .maintable table thead tr {
+	height: 0.5rem;
+}
+.mainbox .maintableAlarm table thead tr {
+	height: 0.5rem;
+}
+
+.mainbox .maintable table thead tr th {
+	font-size: 0.1875rem;
+	font-weight: 600;
+	height: 0.4375rem;
+	color: #61d2f7;
+	text-align: center;
+	border-bottom: 3px solid #7ddffe;
+	background: url(../images/line.png) rgba(255, 255, 255, 0.1);
+	white-space: nowrap; /* 防止内容换行 */
+	overflow: hidden; /* 隐藏溢出内容 */
+	text-overflow: ellipsis; /* 超出显示省略号 */
+	max-width: 100px; /* 根据需要设置表头单元格的最大宽度 */
+}
+
+.mainbox .maintableAlarm table thead tr th {
+	font-size: 0.1875rem;
+	font-weight: 600;
+	height: 0.4375rem;
+	color: #61d2f7;
+	text-align: center;
+	border-bottom: 3px solid #7ddffe;
+	background: url(../images/line.png) rgba(255, 255, 255, 0.1);
+	white-space: nowrap; /* 防止内容换行 */
+	overflow: hidden; /* 隐藏溢出内容 */
+	text-overflow: ellipsis; /* 超出显示省略号 */
+	max-width: 100px; /* 根据需要设置表头单元格的最大宽度 */
+}
+
+
+
+.mainbox .maintable table tbody tr {
+	height: 0.5rem;
+}
+
+.mainbox .maintableAlarm table tbody tr {
+	height: 0.5rem;
+}
+
+
+
+
+.mainbox .maintable table tbody tr td {
+	height: 0.1375rem;
+	font-size: 0.2575rem;
+	text-align: center;
+	padding: 8px;
+	border: 1px solid rgba(0, 64, 128, 0.3);
+	color: #ffffff;
+	font-weight: bold; /* 设置字体加粗 */
+	border: none; /* 去除单元格的网格线 */
+	white-space: nowrap; /* 防止内容换行 */
+	overflow: hidden; /* 隐藏溢出内容 */
+	text-overflow: ellipsis; /* 添加省略号表示溢出部分 */
+	max-width: 100px; /* 根据需要设置单元格最大宽度 */
+}
+
+.mainbox .maintable table tbody tr td.status-in-progress {
+	color: #7ddffe !important; /* 强制应用绿色字体 */
+}
+
+.mainbox .maintable table tbody tr td.status-not-started {
+	color: #e57b78 !important; /* 强制应用绿色字体 */
+}
+
+.mainbox .maintable table tbody tr td.status-completed {
+	color: #aedd9c !important; /* 强制应用绿色字体 */
+}
+
+.mainbox .maintableAlarm table tbody tr td {
+	height: 0.1375rem;
+	font-size: 0.2575rem;
+	text-align: center;
+	padding: 8px;
+	border: 1px solid rgba(0, 64, 128, 0.3);
+	color: #ffffff;
+	font-weight: bold; /* 设置字体加粗 */
+	border: none; /* 去除单元格的网格线 */
+	white-space: nowrap; /* 防止内容换行 */
+	overflow: hidden; /* 隐藏溢出内容 */
+	text-overflow: ellipsis; /* 添加省略号表示溢出部分 */
+	max-width: 100px; /* 根据需要设置单元格最大宽度 */
+}
+
+.mainbox .maintableAlarm table tbody tr td.status-in-progress {
+	color: #7ddffe !important; /* 强制应用绿色字体 */
+}
+
+.mainbox .maintableAlarm table tbody tr td.status-not-started {
+	color: #e57b78 !important; /* 强制应用绿色字体 */
+}
+
+.mainbox .maintableAlarm table tbody tr td.status-completed {
+	color: #aedd9c !important; /* 强制应用绿色字体 */
+}
+
+
+
+.mainbox .maintable table {
+	table-layout: fixed; /* 强制表格宽度不变 */
+	width: 100%; /* 表格宽度占满容器 */
+}
+
+.mainbox .maintableAlarm table {
+	table-layout: fixed; /* 强制表格宽度不变 */
+	width: 100%; /* 表格宽度占满容器 */
+}
+
+.mainbox .productsum {
+	display: flex;
+	margin-top: 0.125rem;
+	background-color: rgba(101, 132, 226, 0.1);
+	padding: 0.125rem;
+}
+
+.mainbox .productsum .no1 {
+	flex: 1;
+	position: relative;
+	border: 1px solid rgba(25, 186, 139, 0.17);
+}
+
+.mainbox .productsum .no1 li {
+	flex: 1;
+	text-align: center;
+	color: rgba(255, 255, 255, 0.7);
+	/* font-size: 0.225rem;
+	height: 0.5rem;
+	line-height: 0.5rem; */
+	font-size: 0.122rem;
+	height: 0.25rem;
+	line-height: 0.2rem;
+}
+
+.mainbox .productsum .no2 {
+	flex: 1;
+	position: relative;
+	border: 1px solid rgba(25, 186, 139, 0.17);
+}
+
+.mainbox .productsum .no2 li {
+	position: relative;
+	flex: 1;
+	/* line-height: 0.5rem;
+	font-size: 0.5rem; */
+	line-height: 0.2rem;
+	font-size: 0.122rem;
+	height: 0.25rem;
+	color: #ffeb7b;
+	text-align: center;
+	font-family: electronicFont;
+}
+
+.mainbox .productsum .no2 li:first-child {
+	font-size: 0.122rem; /* 调整字体大小 */
+}
+
+.mainbox .panel .chart {
+	margin-top: 0.225rem;;
+	height: 4.325rem;
+	/* background-color: #ffeb7b; */
+}
+.maintableAlarm {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 10px;
+    border: 1px solid rgba(25, 186, 139, 0.17);
+}
+
+.stationtable-container {
+    flex: 2; /* 左侧表格宽度 */
+    margin-right: 10px;
+}
+
+.piechart-container h2 {
+    margin: 0; /* 去掉标题的外边距 */
+    padding: 0; /* 去掉标题的内边距 */
+    line-height: 1.2; /* 根据需要调整行高 */
+    text-align: center; /* 确保居中显示 */
+    color: #fff; /* 标题颜色 */
+}
+.piechart-container {
+    padding: 0; /* 确保容器没有额外填充 */
+}
+
+
+
+

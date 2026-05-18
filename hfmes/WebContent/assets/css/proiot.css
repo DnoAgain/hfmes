@@ -1,0 +1,73 @@
+.glyphicon {
+fill:white ;
+stroke: black;
+stroke-width: 1px;
+}
+
+.glyphicon-red {
+fill:red ;
+stroke: white;
+stroke-width: 1px;
+}
+.glyphicon-arrow-left{
+	background:url("../bootstrap5/icons/caret-left.svg")  no-repeat center;
+	background-size:50%;
+	padding: 1em;
+}
+.glyphicon-arrow-right{
+	background:url("../bootstrap5/icons/caret-right.svg")  no-repeat center ;
+	background-size:50%;
+	padding: 1em;
+}
+
+.glyphicon-pencil{
+	
+	background:url("../bootstrap5/icons/pencil.svg")  no-repeat center center;;
+	background-size:50%;
+	padding: 1em;
+}
+.glyphicon-trash{
+	background:url("../bootstrap5/icons/trash.svg")  no-repeat center center;;
+	background-size:50%;
+	padding: 1em;
+}
+.glyphicon-remove{
+	background:url("../bootstrap5/icons/repeat.svg")  no-repeat center center;;
+	background-size:50%;
+	padding: 1em;
+}
+.glyphicon-calendar{
+	background:url("../bootstrap5/icons/calendar3.svg")  no-repeat center center;;
+	background-size:50%;
+	padding: 1em;
+}
+.glyphicon-arrow-down{
+	
+	background:url("../bootstrap5/icons/download.svg")  no-repeat center center;;
+	background-size:50%;
+	padding: 1em;
+}
+.glyphicon-cancel{
+	
+	background:url("../bootstrap5/icons/x-circle-fill.svg")  no-repeat center center;;
+	background-size:50%;
+	padding: 1em;
+}
+
+.glyphicon-apple{
+	background:url("../bootstrap5/icons/apple.svg")  no-repeat center;
+	background-size:50%;
+	padding: 1em;
+}
+.glyphicon-ok{
+	background:url("../bootstrap5/icons/check2.svg")  no-repeat center;
+	background-size:70%;
+	padding: 1em;
+	
+}
+.glyphicon-remove{
+	background:url("../bootstrap5/icons/x.svg")  no-repeat center;
+	background-size:70%;
+	padding: 1em;
+	
+}

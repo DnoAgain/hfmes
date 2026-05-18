@@ -1,0 +1,449 @@
+body,html{height: 100%; }
+#outer {height: 100%; overflow: hidden; position: relative;width: 100%; background:white; }
+#outer[id] {display: table; position: static;}
+#middle {position: absolute; top: 50%;text-align:center;} /* for explorer only*/
+#middle[id] {display: table-cell; vertical-align: middle; position: static;}
+
+.wrap {
+	margin: 15px 30px 0 100px;
+	width: 1390px;
+	height: 200px;
+}
+
+.tableDiv {
+	
+	float: left;
+	width: 155px;
+	height: 25px;
+	border: 2px solid #F0F8FF;
+	font-size: 13pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #4682B4;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+	
+}
+
+
+.planDiv {
+	
+	float: left;
+	width: 255px;
+	height: 25px;
+	border: 2px solid #F0F8FF;
+	font-size: 13pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #4682B4;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+	
+}
+
+.postitle {
+	float: left;
+	width: 43px;
+	height: 25px;
+	border: 2px solid #FFFFFF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #FFFFFF;
+	font-family: 黑体;
+	font-weight: bold;
+	color: #000000;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.postitleDesc {
+	float: left;
+	width: 43px;
+	height: 70px;
+	border: 2px solid #FFFFFF;
+	font-size: 8pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #FFFFFF;
+	font-family: 黑体;
+	font-weight: bold;
+	color: #000000;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+
+.postitleDesc-short {
+	float: left;
+	width: 43px;
+	height: 40px;
+	border: 2px solid #FFFFFF;
+	font-size: 8pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #FFFFFF;
+	font-family: 黑体;
+	font-weight: bold;
+	color: #000000;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posone {
+	float: left;
+	width: 55px;
+	height: 100px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #4682B4;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+
+.posoneshort {
+	float: left;
+	width: 55px;
+	height: 100px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #4682B4;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posoneshortupper {
+	float: left;
+	width: 55px;
+	height: 100px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	top:-30px;
+	margin-bottom: -1px;
+	border-bottom: 1;
+	background: #4682B4;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posoneshortupperwhite {
+	float: left;
+	width: 55px;
+	height: 130px;
+	/*border: 2px solid #F0F8FF;*/
+	border: 0px solid #FFFFFF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-bottom: -1px;
+	border-bottom: 1;
+	background: #ffffff;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posoneshortupperdiv {
+	float: left;
+	width: 55px;
+	height: 100px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -1px;
+	margin-top:28px;
+	margin-bottom: auto;
+	background: #4682B4;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posonelong {
+	float: left;
+	width: 43px;
+	height: 80px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #4682B4;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posonelongwhite {
+	float: left;
+	width: 43px;
+	height: 130px;
+	border: 0px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #ffffff;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+
+
+
+
+
+.posmid {
+	float: left;
+	width: 43px;
+	height: 30px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #c0c0c0;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posmidbuf {
+	float: left;
+	width: 43px;
+	height:60px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #c0c0c0;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+
+.posmidbufwhite {
+	float: left;
+	width: 43px;
+	height:60px;
+	border: 0px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #ffffff;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.title {
+	float: left;
+	width: 80.5px;
+	height: 25px;
+	border: 2px solid #FFFFFF;
+	font-size: 13pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #FFFFFF;
+	font-family: 黑体;
+	font-weight: bold;
+	color: #000000;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.one {
+	float: left;
+	width: 80.5px;
+	height: 55px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #4682B4;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.two {
+	float: left;
+	width: 82px;
+	height: 20px;
+	border: 2px solid #F0F8FF;
+	font-size: 20pt;
+	border-right: 1 none;
+	border-left: 0 none;
+	border-top: 0 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 0;
+	background: #FFFFFF;
+	color: #FFFFFF;
+}
+
+.three {
+	float: left;
+	width: 80px;
+	height: 55px;
+	border: 2px solid #F0F8FF;
+	border-right: 1 none;
+	border-left: 1 none;
+	border-top: 0 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 0;
+}
+
+.four {
+	float: left;
+	width: 82px;
+	height: 55px;
+	border: 2px solid #F0F8FF;
+	border-right: 1 none;
+	border-left: 0 none;
+	border-top: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 0 none;
+}
+
+
+
+
+
+.space {
+	float: left;
+	width: 80.5px;
+	height: 55px;
+	border: 2px solid #F0F8FF;
+	border-right: 1 none;
+	border-left: 1 none;
+	border-top: 0 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 0 none;
+}
+
+.title2 {
+	float: left;
+	width: 80.5px;
+	height: 10px;
+	border: 2px solid #F0F8FF;
+	font-size: 13pt;
+	border-right: 1 none;
+	border-left: 1 none;
+	border-top: 0 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	border-bottom: 0 none;
+	font-family: 黑体;
+	font-weight: bold;
+	color: #000000;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+
+</style>
+
+<style>
+.div_parent {
+	width: 1555px;
+	border: 0px solid purple;
+	overflow-y: hidden;
+	overflow-x: auto;
+	white-space: nowrap;
+}
+
+.div_child {
+	width: 455px;
+	height: 100px;
+	border: 0px solid green;
+	display: inline-block;
+	margin: 1ex;
+	color: #000000;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+div#rMenu {position:absolute; visibility:hidden; margin-left:0px;top:0; background-color: transparent;
+text-align: left; ;padding: 0px;border: 0;outline: 0;width:155px; height:90px;}
+div#rMenu ul li{
+
+    width:88px; 
+    height:40px;
+	margin: 1px 0;
+	padding:0px;
+	position:relative;
+	margin-left:0px;
+	cursor: pointer;
+	font-size:15px;
+	font-family:微软雅黑;
+	list-style-type:none;/*去掉节点*/
+	color:#7F7F7F; /*文字颜色 */
+	background-color:#FFFFFF;;/*每行长方格的背景颜色 */
+}
+
+.b_main{position:absolute} 
+.out{ 
+position:absolute; 
+top:7px; 
+border-color:transparent #ffff00 transparent transparent; 
+border-style:dashed dashed solid dashed; 
+border-width:8px; 
+
+} 
+.in{ 
+position:absolute; 
+border-color:transparent #ff0000 transparent transparent; 
+border-style:dashed dashed solid dashed; 
+border-width:8px; 
+
+top:-8px; 
+left:-6px; 
+} 
+.border{ 
+position:relative; 
+border:1px solid #ffff00; 
+padding:10px; 
+left:16px; 
+border-radius:5px; 
+background-color:#ffffff;
+} 
+

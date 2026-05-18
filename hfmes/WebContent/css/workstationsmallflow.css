@@ -1,0 +1,358 @@
+body,html{height: 100%; }
+#outer {height: 100%; overflow: hidden; position: relative;width: 100%; background:white; }
+#outer[id] {display: table; position: static;}
+#middle {position: absolute; top: 50%;text-align:center;} /* for explorer only*/
+#middle[id] {display: table-cell; vertical-align: middle; position: static;}
+:root {
+  --column-width: 40px;
+  --column-width-small:10px;
+  --column-long-height: 60px;
+  --active-color:#000000;
+}
+.wrap {
+	margin: 15px 30px 0 100px;
+	width: 1390px;
+	height: 200px;
+}
+
+
+
+
+
+
+.postitle {
+	float: left;
+	width: var( --column-width ) ;
+	height: 25px;
+	border: 2px solid #FFFFFF;
+	font-size: 8pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #FFFFFF;
+	font-family: 黑体;
+	font-weight: bold;
+	color: #000000;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+.postitleSmall {
+	float: left;
+	width: var( --column-width-small ) ;
+	height: 25px;
+	border: 2px solid #FFFFFF;
+	font-size: 8pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #FFFFFF;
+	font-family: 黑体;
+	font-weight: bold;
+	color: #000000;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.postitleDesc {
+	float: left;
+	width: var( --column-width ) ;
+	height: 40px;
+	border: 2px solid #FFFFFF;
+	font-size: 8pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #FFFFFF;
+	font-family: 黑体;
+	font-weight: bold;
+	color: #000000;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+.postitleDescSmall {
+	float: left;
+	width: var( --column-width-small ) ;
+	height: 40px;
+	border: 2px solid #FFFFFF;
+	font-size: 8pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #FFFFFF;
+	font-family: 黑体;
+	font-weight: bold;
+	color: #000000;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posone {
+	float: left;
+	width: 57px;
+	height: 100px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #19ad4d;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+
+.posoneshort {
+	float: left;
+	width: 57px;
+	height: 100px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #19ad4d;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+.posoneshortred {
+	float: left;
+	width: 57px;
+	height: 100px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #ff0000;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posoneshortupper {
+	float: left;
+	width: 57px;
+	height: 100px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	top:-30px;
+	margin-bottom: -1px;
+	border-bottom: 1;
+	background: #19ad4d;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posoneshortupperwhite {
+	float: left;
+	width: 57px;
+	height: 130px;
+	/*border: 2px solid #F0F8FF;*/
+	border: 0px solid #FFFFFF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-bottom: -1px;
+	border-bottom: 1;
+	background: #ffffff;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posoneshortupperdiv {
+	float: left;
+	width: 57px;
+	height: 100px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -1px;
+	margin-top:28px;
+	margin-bottom: -1px;
+	border-bottom: 1;
+	background: #19ad4d;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+.posoneshortupperdivred {
+	float: left;
+	width: 57px;
+	height: 100px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -1px;
+	margin-top:28px;
+	margin-bottom: -1px;
+	border-bottom: 1;
+	background: #ff0000;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posonelong {
+	float: left;
+	width: var( --column-width ) ;
+	height: var(--column-long-height);
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #19ad4d;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+
+.posonelongseleted_true{
+	float: left;
+	width: var( --column-width ) ;
+	height: var(--column-long-height);
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: var(--active-color);
+	color: #ffffff;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posonelongseleted_false{
+	float: left;
+	width: var( --column-width ) ;
+	height: var(--column-long-height);
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #19ad4d;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+
+.posonelongwhite {
+	float: left;
+	width: var( --column-width ) ;
+	height: var(--column-long-height);
+	border: 0px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #ffffff;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.posonelongwhiteSmall {
+	float: left;
+	width: var( --column-width-small ) ;
+	height: var(--column-long-height);
+	border: 0px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #ffffff;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+
+
+
+.posonelongred {
+	float: left;
+	width: var( --column-width ) ;
+	height: var(--column-long-height);
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #ff0000;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+
+
+
+
+
+.posmid {
+	float: left;
+	width: var( --column-width ) ;
+	height: 20px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #c0c0c0;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+.posmidSmall {
+	float: left;
+	width: var( --column-width-small ) ;
+	height: 20px;
+	border: 2px solid #F0F8FF;
+	font-size: 10pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #c0c0c0;
+	color: #FFFFFF;
+	font-family: 黑体;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+.title {
+	float: left;
+	width: 80.5px;
+	height: 25px;
+	border: 2px solid #FFFFFF;
+	font-size: 13pt;
+	border-right: 1 none;
+	margin-left: -2px;
+	margin-top: -1px;
+	border-bottom: 1;
+	background: #FFFFFF;
+	font-family: 黑体;
+	font-weight: bold;
+	color: #000000;
+	filter: progid:DXImageTransform.microsoft.engrave(bias=0.5);
+}
+
+

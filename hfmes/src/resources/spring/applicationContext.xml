@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:p="http://www.springframework.org/schema/p"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xmlns:aop="http://www.springframework.org/schema/aop" xmlns:tx="http://www.springframework.org/schema/tx"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans 
+       http://www.springframework.org/schema/beans/spring-beans-4.0.xsd
+       http://www.springframework.org/schema/context 
+       http://www.springframework.org/schema/context/spring-context-4.0.xsd
+       http://www.springframework.org/schema/tx 
+       http://www.springframework.org/schema/tx/spring-tx-4.0.xsd
+       http://www.springframework.org/schema/aop
+       http://www.springframework.org/schema/aop/spring-aop-4.0.xsd" >
+    <!-- 扫描类包，将标注Spring注解的类自动转化Bean，同时完成Bean的注入 -->
+   
+    <context:component-scan base-package="com.proiot">
+         <context:include-filter type="annotation" expression="org.springframework.stereotype.Controller"/>   
+    </context:component-scan> 
+    
+   
+    
+    
+   
+    
+	 <bean id="propertyConfigurer" class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">  
+        <property name="locations">  
+           <list>  
+              <!-- 这里支持多种寻址方式：classpath和file -->  
+              <value>classpath:tablemapping.properties</value>  
+              <value>classpath:application.properties</value>  
+            </list>  
+        </property>  
+    </bean>  
+	    	
+	  	
+	
+		
+	<!-- 通过AOP配置提供事务增强，让service包下所有Bean的所有方法拥有事务 -->
+	<aop:config proxy-target-class="true">
+		<aop:pointcut id="serviceMethod"
+			expression=" execution(* com.proiot.*.service..*(..))" />
+		<aop:advisor pointcut-ref="serviceMethod" advice-ref="txAdvice" />
+	</aop:config>	
+	
+	
+	<!-- -事物处理增加方法映射 -->
+	<!-- -对应每个service中的方法 -->
+	<!-- <tx:advice id="txAdvice" transaction-manager="transactionManager"> -->
+	<tx:advice id="txAdvice" transaction-manager="hibernateTransactionManager">
+		<tx:attributes>
+		    <tx:method name="login*" propagation="REQUIRED" read-only="false" />
+		    <tx:method name="regiseter*" propagation="REQUIRED" read-only="false" />
+			<tx:method name="add*" propagation="REQUIRED" read-only="false" />
+			<tx:method name="update*" propagation="REQUIRED" read-only="false" />
+			<tx:method name="delete*" propagation="REQUIRED" read-only="false" />
+			<tx:method name="increase*" propagation="REQUIRED" read-only="false" />
+			<tx:method name='drop*'   propagation="REQUIRED" read-only="false" />
+			<tx:method name='confirm*'   propagation="REQUIRED" read-only="false" />
+			<tx:method name='cancel*'   propagation="REQUIRED" read-only="false" />
+			<tx:method name='change*'   propagation="REQUIRED" read-only="false" />
+		</tx:attributes>
+	</tx:advice>
+	
+	<bean id="hibernateTemplate" class="org.springframework.orm.hibernate5.HibernateTemplate">
+        <property name="sessionFactory">
+            <ref bean="sessionFactory"/>
+        </property>
+    </bean>
+	<bean id="sessionFactory" class="org.springframework.orm.hibernate5.LocalSessionFactoryBean"> 
+		<property name="dataSource" ref="hibernateDataSource"/>
+<!-- 		<property name="packagesToScan" value="com.proiot.ems.*.*"/>如果多个，用“,”分隔 -->
+          <property name="packagesToScan" value="com.proiot.**.*"/>
+		<property name="hibernateProperties">
+			<props>
+			    <!-- 暂时不配置ecache -->
+				<prop key="hibernate.cache.region.factory_class">org.hibernate.cache.ehcache.EhCacheRegionFactory</prop>
+				<prop key="net.sf.ehcache.configurationResourceName">cache/ehcache-hibernate-local.xml</prop> 
+				<prop key="hibernate.cache.use_second_level_cache">true</prop>
+				<prop key="hibernate.cache.use_query_cache">true</prop>
+				<prop key="hibernate.search.default.directory_provider">filesystem</prop>
+				<prop key="hibernate.search.default.indexBase">indexes</prop>
+				<prop key="hibernate.show_sql">true</prop>
+				<prop key="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</prop>
+				<prop key="jdbc.use_scrollable_resultset">false</prop>
+				<prop key="jdbc.fetch_size">50</prop> 
+                <prop key="jdbc.batch_size">25</prop>
+				</props>
+		</property>
+		<!-- <property name="mappingLocations">
+		<list>
+		    <value>classpath*:com/proiot/login/domain/User.hbm.xml</value>
+		</list>
+		</property> -->
+		<!-- 表名和字段命名默认规则 -->
+		<!-- java property named 'firstName' mapping to column named 'first_name' in table -->
+		<!-- <property name="namingStrategy">
+			<bean class="org.hibernate.cfg.ImprovedNamingStrategy" />
+			<bean class="com.proiot.utils.database.ProiotImprovedNamingStrategy" />
+			
+		</property> -->
+		
+		 <property name="ImplicitNamingStrategy">
+         
+         <bean class="org.hibernate.boot.model.naming.ImplicitNamingStrategyLegacyHbmImpl" /> 
+     </property>
+     <property name="PhysicalNamingStrategy">
+         <bean class="com.proiot.utils.database.ProiotImprovedImplicit"></bean>
+        
+     </property>
+		
+	</bean>
+	<bean id="hibernateTransactionManager" class="org.springframework.orm.hibernate5.HibernateTransactionManager">  
+        <property name="sessionFactory" ref="sessionFactory" />  
+    </bean>
+	<bean id="hibernateDataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close"> 
+		    <!-- 数据源驱动类可不写，Druid默认会自动根据URL识别DriverClass -->
+		    <property name="driverClassName" value="org.postgresql.Driver"  />
+		    
+			<!-- 基本属性 url、user、password -->
+			<!-- -127.0.0.1 -->
+			<!-- 192.168.10.20 -->
+			<!-- <property name="url" value="jdbc:postgresql://127.0.0.1:5432/yihe" />
+			<property name="username" value="ems_dev" />
+			<property name="password" value="admin123" /> -->
+			
+			<property name="url" value="${jdbc.url}" />
+			<property name="username" value="${jdbc.user}" />
+			<property name="password" value="${jdbc.user.password}" />
+			
+			<!-- 配置初始化大小、最小、最大 -->
+			<property name="initialSize" value="3" />
+			<property name="minIdle" value="3" /> 
+			<property name="maxActive" value="20" />
+			
+			<!-- 配置获取连接等待超时的时间 -->
+			<property name="maxWait" value="60000" />
+			
+			<!-- 配置间隔多久才进行一次检测，检测需要关闭的空闲连接，单位是毫秒 -->
+			<property name="timeBetweenEvictionRunsMillis" value="60000" />
+			
+			<!-- 配置一个连接在池中最小生存的时间，单位是毫秒 -->
+			<property name="minEvictableIdleTimeMillis" value="300000" />
+			
+			<property name="validationQuery" value="SELECT 'x'" />
+			<property name="testWhileIdle" value="true" />
+			<property name="testOnBorrow" value="false" />
+			<property name="testOnReturn" value="false" />
+			
+			<!-- 配置监控统计拦截的filters -->
+		    <property name="filters" value="stat" /> 
+		</bean>
+		
+	   <bean id="XMHFWebservice" class="com.proiot.webservice.XMHFWebservice">
+		    <property name="remoteSAPFactory" 
+		        value="${remoteSAP.remoteSAPFactory}" >
+		    </property>
+		    <property name="remoteSAPUser" 
+		        value="${remoteSAP.remoteSAPUser}" >
+		    </property>
+		    <property name="remoteSAPPassword" 
+		        value="${remoteSAP.remoteSAPPassword}" >
+		    </property>
+		    <property name="remoteFrameWBSTodoUrl" 
+		        value="${remoteSAP.getFrameWBSToDo.url}" >
+		    </property>
+		    <property name="remoteBreakerWBSTodoUrl" 
+		        value="${remoteSAP.getBreakerWBSToDo.url}" >
+		    </property>
+		    <property name="remoteCompleteUrl" 
+		        value="${remoteSAP.sendComplete.url}" >
+		    </property>
+		    <property name="returnInvokeUrl" 
+		        value="${remoteSAP.returnInvokeUrl}" >
+		    </property>
+		    <property name="remoteQualityUrl" 
+		        value="${remoteSAP.remoteQualityUrl}" >
+		    </property>
+		    <property name="remoteDocumentUrl" 
+		        value="${remoteSAP.remoteDocumentUrl}" >
+		    </property>
+	
+		   
+		    
+		    <!--  <property name="sendProductStartUrl" 
+		        value="${remoteERP.sendProductStart.url}" >
+		    </property>
+		    <property name="sendProductStepUrl" 
+		        value="${remoteERP.sendProductStep.url}" >
+		    </property>
+		    <property name="sendProductQcUrl" 
+		        value="${remoteERP.sendProductQc.url}" >
+		    </property>
+		    
+		    <property name="getFramePlanUrl" 
+		        value="${remoteERP.getFramePlan.url}" >
+		    </property>
+		    <property name="sendFrameStepUrl" 
+		        value="${remoteERP.sendFrameStep.url}" >
+		    </property>  -->
+		    
+		    
+		</bean> 
+</beans>

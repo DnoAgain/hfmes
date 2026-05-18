@@ -1,0 +1,163 @@
+一月 15, 2015 9:54:12 上午 org.apache.catalina.core.AprLifecycleListener init
+信息: The APR based Apache Tomcat Native library which allows optimal performance in production environments was not found on the java.library.path: E:\jre8\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;E:\nodejs\;E:\maven302\bin;C:\Users\Administrator\AppData\Roaming\npm;;e:\apache-ant-1.9.4\bin;F:\Python34;;.
+一月 15, 2015 9:54:12 上午 org.apache.tomcat.util.digester.SetPropertiesRule begin
+警告: [SetPropertiesRule]{Server/Service/Engine/Host/Context} Setting property 'source' to 'org.eclipse.jst.jee.server:emspro' did not find a matching property.
+一月 15, 2015 9:54:12 上午 org.apache.tomcat.util.digester.SetPropertiesRule begin
+警告: [SetPropertiesRule]{Server/Service/Engine/Host/Context} Setting property 'source' to 'org.eclipse.jst.jee.server:ems' did not find a matching property.
+一月 15, 2015 9:54:12 上午 org.apache.coyote.AbstractProtocol init
+信息: Initializing ProtocolHandler ["http-nio-8080"]
+一月 15, 2015 9:54:12 上午 org.apache.tomcat.util.net.NioSelectorPool getSharedSelector
+信息: Using a shared selector for servlet write/read
+一月 15, 2015 9:54:12 上午 org.apache.coyote.AbstractProtocol init
+信息: Initializing ProtocolHandler ["ajp-nio-8009"]
+一月 15, 2015 9:54:12 上午 org.apache.tomcat.util.net.NioSelectorPool getSharedSelector
+信息: Using a shared selector for servlet write/read
+一月 15, 2015 9:54:12 上午 org.apache.catalina.startup.Catalina load
+信息: Initialization processed in 576 ms
+一月 15, 2015 9:54:12 上午 org.apache.catalina.core.StandardService startInternal
+信息: Starting service Catalina
+一月 15, 2015 9:54:12 上午 org.apache.catalina.core.StandardEngine startInternal
+信息: Starting Servlet Engine: Apache Tomcat/8.0.9
+一月 15, 2015 9:54:13 上午 org.apache.catalina.util.SessionIdGenerator createSecureRandom
+信息: Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [139] milliseconds.
+一月 15, 2015 9:54:17 上午 org.apache.catalina.core.ApplicationContext log
+信息: No Spring WebApplicationInitializer types detected on classpath
+一月 15, 2015 9:54:17 上午 org.apache.catalina.core.ApplicationContext log
+信息: Initializing Spring root WebApplicationContext
+一月 15, 2015 9:54:17 上午 org.springframework.web.context.ContextLoader initWebApplicationContext
+信息: Root WebApplicationContext: initialization started
+一月 15, 2015 9:54:18 上午 org.springframework.context.support.AbstractApplicationContext prepareRefresh
+信息: Refreshing Root WebApplicationContext: startup date [Thu Jan 15 09:54:18 CST 2015]; root of context hierarchy
+一月 15, 2015 9:54:18 上午 org.springframework.beans.factory.xml.XmlBeanDefinitionReader loadBeanDefinitions
+信息: Loading XML bean definitions from file [E:\eclipse42_wk\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\emspro\WEB-INF\classes\applicationContext.xml]
+一月 15, 2015 9:54:18 上午 org.springframework.beans.factory.xml.XmlBeanDefinitionReader loadBeanDefinitions
+信息: Loading XML bean definitions from file [E:\eclipse42_wk\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\emspro\WEB-INF\classes\applicationSpringSecurity.xml]
+一月 15, 2015 9:54:18 上午 org.springframework.security.core.SpringSecurityCoreVersion performVersionChecks
+信息: You are running with Spring Security Core 3.2.5.RELEASE
+一月 15, 2015 9:54:18 上午 org.springframework.security.config.SecurityNamespaceHandler <init>
+信息: Spring Security 'config' module version is 3.2.5.RELEASE
+一月 15, 2015 9:54:18 上午 org.springframework.security.config.http.AuthenticationConfigBuilder createLoginPageFilterIfNeeded
+信息: No login page configured. The default internal one will be used. Use the 'login-page' attribute to set the URL of the login page.
+一月 15, 2015 9:54:18 上午 org.springframework.security.config.http.HttpSecurityBeanDefinitionParser checkFilterChainOrder
+信息: Checking sorted filter chain: [Root bean: class [org.springframework.security.web.context.SecurityContextPersistenceFilter]; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodName=null; destroyMethodName=null, order = 200, Root bean: class [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter]; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodName=null; destroyMethodName=null, order = 400, Root bean: class [org.springframework.security.web.authentication.logout.LogoutFilter]; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodName=null; destroyMethodName=null, order = 700, <org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter#0>, order = 1100, Root bean: class [org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter]; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodName=null; destroyMethodName=null, order = 1300, Root bean: class [org.springframework.security.web.authentication.www.BasicAuthenticationFilter]; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodName=null; destroyMethodName=null, order = 1500, Root bean: class [org.springframework.security.web.savedrequest.RequestCacheAwareFilter]; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodName=null; destroyMethodName=null, order = 1600, Root bean: class [org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter]; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodName=null; destroyMethodName=null, order = 1700, Root bean: class [org.springframework.security.web.authentication.AnonymousAuthenticationFilter]; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodName=null; destroyMethodName=null, order = 2000, Root bean: class [org.springframework.security.web.session.SessionManagementFilter]; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodName=null; destroyMethodName=null, order = 2100, Root bean: class [org.springframework.security.web.access.ExceptionTranslationFilter]; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodName=null; destroyMethodName=null, order = 2200, <org.springframework.security.web.access.intercept.FilterSecurityInterceptor#0>, order = 2300]
+09:54:19,451 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.groovy]
+09:54:19,451 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
+09:54:19,452 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [file:/E:/eclipse42_wk/.metadata/.plugins/org.eclipse.wst.server.core/tmp0/wtpwebapps/emspro/WEB-INF/classes/logback.xml]
+09:54:19,565 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - Setting ReconfigureOnChangeFilter scanning period to 50 minutes
+09:54:19,565 |-INFO in ReconfigureOnChangeFilter{invocationCounter=0} - Will scan for changes in [[E:\eclipse42_wk\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\emspro\WEB-INF\classes\logback.xml]] every 3000 seconds. 
+09:54:19,565 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - Adding ReconfigureOnChangeFilter as a turbo filter
+09:54:19,576 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Using current interpretation time, i.e. now, as time reference.
+09:54:19,580 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Adding property to the context with key="bySecond" and value="20150115T095419" to the LOCAL scope
+09:54:19,581 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+09:54:19,590 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [STDOUT]
+09:54:19,617 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+09:54:19,725 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.FileAppender]
+09:54:19,728 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [FILE]
+09:54:19,732 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+09:54:19,733 |-INFO in ch.qos.logback.core.FileAppender[FILE] - File property is set to [g:/temp/logs/myapp_20150115T095419.log]
+09:54:19,737 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+09:54:19,739 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [DAYROLLERFILE]
+09:54:19,778 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy - No compression will be used
+09:54:19,781 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy - Will use the pattern g:/temp/logs/dao_%d{yyyy-MM-dd_HH-mm}.%i.log for the active file
+09:54:19,788 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@5219300f - The date pattern is 'yyyy-MM-dd_HH-mm' from file name pattern 'g:/temp/logs/dao_%d{yyyy-MM-dd_HH-mm}.%i.log'.
+09:54:19,788 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@5219300f - Roll-over every minute.
+09:54:19,789 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@5219300f - Setting initial period to Thu Jan 15 09:48:43 CST 2015
+09:54:19,794 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+09:54:19,798 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[DAYROLLERFILE] - Active log file name: logFile.log
+09:54:19,798 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[DAYROLLERFILE] - File property is set to [logFile.log]
+09:54:19,800 |-INFO in ch.qos.logback.classic.joran.action.LoggerAction - Setting level of logger [controllerLogger] to DEBUG
+09:54:19,800 |-INFO in ch.qos.logback.classic.joran.action.LoggerAction - Setting additivity of logger [controllerLogger] to false
+09:54:19,800 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [FILE] to Logger[controllerLogger]
+09:54:19,802 |-INFO in ch.qos.logback.classic.joran.action.LoggerAction - Setting level of logger [daoLogger] to DEBUG
+09:54:19,802 |-INFO in ch.qos.logback.classic.joran.action.LoggerAction - Setting additivity of logger [daoLogger] to false
+09:54:19,802 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [DAYROLLERFILE] to Logger[daoLogger]
+09:54:19,802 |-INFO in ch.qos.logback.classic.joran.action.RootLoggerAction - Setting level of ROOT logger to ERROR
+09:54:19,803 |-ERROR in ch.qos.logback.core.joran.action.AppenderRefAction - Could not find an appender named [ROLLERFILE]. Did you define it below instead of above in the configuration file?
+09:54:19,803 |-ERROR in ch.qos.logback.core.joran.action.AppenderRefAction - See http://logback.qos.ch/codes.html#appender_order for more details.
+09:54:19,803 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - End of configuration.
+09:54:19,805 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@5b71f356 - Registering current configuration as safe fallback point
+09:54:24,710 |-INFO in c.q.l.co.rolling.helper.RenameUtil - Renaming file [logFile.log] to [g:\temp\logs\dao_2015-01-15_09-48.0.log]
+09:54:24,713 |-INFO in ch.qos.logback.core.rolling.helper.SizeAndTimeBasedArchiveRemover@1aef4bca - first clean up after appender initialization
+09:54:24,713 |-INFO in ch.qos.logback.core.rolling.helper.SizeAndTimeBasedArchiveRemover@1aef4bca - periodsElapsed = 336
+一月 15, 2015 9:54:24 上午 org.springframework.orm.hibernate4.HibernateTransactionManager afterPropertiesSet
+信息: Using DataSource [{
+	CreateTime:"2015-01-15 09:54:19",
+	ActiveCount:0,
+	PoolingCount:3,
+	CreateCount:3,
+	DestroyCount:0,
+	CloseCount:1,
+	ConnectCount:1,
+	Connections:[
+		{ID:1291679529, ConnectTime:"2015-01-15 09:54:20", UseCount:0, LastActiveTime:"2015-01-15 09:54:20"},
+		{ID:1249428272, ConnectTime:"2015-01-15 09:54:20", UseCount:0, LastActiveTime:"2015-01-15 09:54:20"},
+		{ID:1077987978, ConnectTime:"2015-01-15 09:54:20", UseCount:1, LastActiveTime:"2015-01-15 09:54:21"}
+	]
+}] of Hibernate SessionFactory for HibernateTransactionManager
+一月 15, 2015 9:54:25 上午 org.springframework.security.web.DefaultSecurityFilterChain <init>
+信息: Creating filter chain: org.springframework.security.web.util.matcher.AnyRequestMatcher@1, [org.springframework.security.web.context.SecurityContextPersistenceFilter@b8e6703, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@380f5b14, org.springframework.security.web.authentication.logout.LogoutFilter@1468d42f, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@54d3f9ae, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@2c1d3a48, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@6e881324, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3c937b76, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7746fbc3, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@324c4019, org.springframework.security.web.session.SessionManagementFilter@1c737447, org.springframework.security.web.access.ExceptionTranslationFilter@3b1ce474, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@7bc48837]
+一月 15, 2015 9:54:25 上午 org.springframework.security.config.http.DefaultFilterChainValidator checkLoginPageIsntProtected
+信息: Checking whether login URL '/spring_security_login' is accessible with your configuration
+一月 15, 2015 9:54:25 上午 org.springframework.web.context.ContextLoader initWebApplicationContext
+信息: Root WebApplicationContext: initialization completed in 7896 ms
+一月 15, 2015 9:54:25 上午 org.apache.catalina.core.ApplicationContext log
+信息: Initializing Spring FrameworkServlet 'springmvc'
+一月 15, 2015 9:54:25 上午 org.springframework.web.servlet.FrameworkServlet initServletBean
+信息: FrameworkServlet 'springmvc': initialization started
+一月 15, 2015 9:54:25 上午 org.springframework.context.support.AbstractApplicationContext prepareRefresh
+信息: Refreshing WebApplicationContext for namespace 'springmvc-servlet': startup date [Thu Jan 15 09:54:25 CST 2015]; parent: Root WebApplicationContext
+一月 15, 2015 9:54:25 上午 org.springframework.beans.factory.xml.XmlBeanDefinitionReader loadBeanDefinitions
+信息: Loading XML bean definitions from ServletContext resource [/WEB-INF/springmvc-servlet.xml]
+一月 15, 2015 9:54:26 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/admin/login.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public org.springframework.web.servlet.ModelAndView com.proiot.security.controller.LoginController.loginPage()
+一月 15, 2015 9:54:26 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/admin/loginoff.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public org.springframework.web.servlet.ModelAndView com.proiot.security.controller.LoginController.loginoffPage(javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:54:26 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/admin/loginCheck.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public org.springframework.web.servlet.ModelAndView com.proiot.security.controller.LoginController.loginCheck(com.proiot.security.domain.User,org.springframework.validation.BindingResult,javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:54:26 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/admin/registerUser.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public org.springframework.web.servlet.ModelAndView com.proiot.security.controller.LoginController.registerUser(com.proiot.security.domain.User,org.springframework.validation.BindingResult,javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:54:26 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/basdict/ajaxSearchDataTypes.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public com.proiot.utils.spring.PaginationSupport com.proiot.bas.controller.BasDictController.ajaxSearchDataType(javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:54:26 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/basdict/ajaxDeleteDataTypes.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public java.lang.String com.proiot.bas.controller.BasDictController.ajaxDeleteDataType(javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:54:26 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/basdict/ajaxUpdateDataTypeCell.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public java.lang.String com.proiot.bas.controller.BasDictController.ajaxUpdateDataTypeCell(javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:54:26 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/basdict/ajaxUpdateDataType.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public java.lang.String com.proiot.bas.controller.BasDictController.ajaxUpdateDataType(javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:54:26 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/basdict/start.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public java.lang.String com.proiot.bas.controller.BasDictController.startPage()
+一月 15, 2015 9:54:26 上午 org.springframework.web.servlet.handler.AbstractHandlerMethodMapping registerHandlerMethod
+信息: Mapped "{[/basdict/searchDataTypes.ef],methods=[],params=[],headers=[],consumes=[],produces=[],custom=[]}" onto public java.lang.String com.proiot.bas.controller.BasDictController.searchDataType(javax.servlet.http.HttpServletRequest)
+一月 15, 2015 9:54:27 上午 org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter initControllerAdviceCache
+信息: Looking for @ControllerAdvice: WebApplicationContext for namespace 'springmvc-servlet': startup date [Thu Jan 15 09:54:25 CST 2015]; parent: Root WebApplicationContext
+一月 15, 2015 9:54:27 上午 org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter initControllerAdviceCache
+信息: Looking for @ControllerAdvice: WebApplicationContext for namespace 'springmvc-servlet': startup date [Thu Jan 15 09:54:25 CST 2015]; parent: Root WebApplicationContext
+一月 15, 2015 9:54:27 上午 org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver initExceptionHandlerAdviceCache
+信息: Detected @ExceptionHandler methods in loginControllerAdvice
+一月 15, 2015 9:54:27 上午 org.springframework.web.servlet.FrameworkServlet initServletBean
+信息: FrameworkServlet 'springmvc': initialization completed in 1520 ms
+一月 15, 2015 9:54:37 上午 org.apache.catalina.core.ApplicationContext log
+信息: No Spring WebApplicationInitializer types detected on classpath
+一月 15, 2015 9:54:38 上午 org.apache.catalina.core.ApplicationContext log
+信息: Initializing Spring root WebApplicationContext
+2015-01-15 09:54:42,507 [localhost-startStop-1] WARN  [net.sf.ehcache.DiskStorePathManager] - diskStorePath 'C:\Users\ADMINI~1\AppData\Local\Temp\ems\ehcache\hibernate' is already used by an existing CacheManager either in the same VM or in a different process.
+The diskStore path for this CacheManager will be set to C:\Users\ADMINI~1\AppData\Local\Temp\ems\ehcache\hibernate\ehcache_auto_created1770126077880892042diskstore.
+To avoid this warning consider using the CacheManager factory methods to create a singleton CacheManager or specifying a separate ehcache configuration (ehcache.xml) for each CacheManager instance.
+一月 15, 2015 9:54:45 上午 org.apache.catalina.core.ApplicationContext log
+信息: Initializing Spring FrameworkServlet 'springServlet'
+一月 15, 2015 9:54:50 上午 org.apache.coyote.AbstractProtocol start
+信息: Starting ProtocolHandler ["http-nio-8080"]
+一月 15, 2015 9:54:50 上午 org.apache.coyote.AbstractProtocol start
+信息: Starting ProtocolHandler ["ajp-nio-8009"]
+一月 15, 2015 9:54:50 上午 org.apache.catalina.startup.Catalina start
+信息: Server startup in 37454 ms
+Hibernate: select count(*) as col_0_0_ from sys_user user0_ where user0_.user_code=? and user0_.password=?
+09:55:17,011 |-INFO in c.q.l.co.rolling.helper.RenameUtil - Renaming file [logFile.log] to [g:\temp\logs\dao_2015-01-15_09-54.0.log]
+09:55:17,016 |-WARN in ch.qos.logback.core.rolling.helper.SizeAndTimeBasedArchiveRemover@1aef4bca - Unexpected periodsElapsed value 0
+Hibernate: select user0_.user_id as user_id1_5_, user0_.create_by as create_b2_5_, user0_.create_datetime as create_d3_5_, user0_.update_by as update_b4_5_, user0_.update_datetime as update_d5_5_, user0_.version as version6_5_, user0_.email as email7_5_, user0_.last_ip as last_ip8_5_, user0_.last_visit as last_vis9_5_, user0_.password as passwor10_5_, user0_.user_code as user_co11_5_, user0_.user_name_cn as user_na12_5_ from sys_user user0_ where user0_.user_code=?
+Hibernate: select nextval ('login_log_login_log_id_seq')
+Hibernate: insert into login_log (ip, login_date, user_id, login_log_id) values (?, ?, ?, ?)
+Hibernate: select count(*) as col_0_0_ from sys_user user0_ where user0_.user_code=? and user0_.password=?
+Hibernate: select user0_.user_id as user_id1_5_, user0_.create_by as create_b2_5_, user0_.create_datetime as create_d3_5_, user0_.update_by as update_b4_5_, user0_.update_datetime as update_d5_5_, user0_.version as version6_5_, user0_.email as email7_5_, user0_.last_ip as last_ip8_5_, user0_.last_visit as last_vis9_5_, user0_.password as passwor10_5_, user0_.user_code as user_co11_5_, user0_.user_name_cn as user_na12_5_ from sys_user user0_ where user0_.user_code=?
+Hibernate: select nextval ('login_log_login_log_id_seq')
+Hibernate: insert into login_log (ip, login_date, user_id, login_log_id) values (?, ?, ?, ?)

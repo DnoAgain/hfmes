@@ -1,0 +1,47 @@
+{
+  "total_rows": "20",
+  "page_data": [
+    {
+      "customer_id": "111",
+      "lastname": "485-CAN",
+      "firstname": "多功能通信模块",
+      "email": "2",
+      "gender": "个",
+      "date_updated":"2014/02/02 14:00" 
+    },
+    
+    {
+      "customer_id": "118",
+      "lastname": "Mo-14-03c",
+      "firstname": "触摸屏面板",
+      "email": "1",
+      "gender": "个",
+      "date_updated":"2014/02/02 15:20" 
+    },
+    {
+      "customer_id": "119",
+      "lastname": "512MBSD",
+      "firstname": "可插拔数据卡",
+      "email": "2",
+      "gender": "块",
+      "date_updated":"2014/02/02 15:11" 
+    },
+    {
+      "customer_id": "120",
+      "lastname": "XE-2-HD",
+      "firstname": "谐波消除模块",
+      "email": "3",
+      "gender": "个",
+      "date_updated":"2014/062/02 15:12" 
+    },
+    
+     {
+      "customer_id": "129",
+      "lastname": "DV_C2_HD",
+      "firstname": "阻抗匹配器",
+      "email": "2",
+      "gender": "套",
+      "date_updated":"2014/07/02 16:00" 
+    }
+  ]
+}

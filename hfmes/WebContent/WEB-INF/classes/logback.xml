@@ -1,0 +1,109 @@
+<configuration  debug="true" scan="true" scanPeriod="3000 seconds" >
+ <timestamp key="bySecond" datePattern="yyyyMMdd'T'HHmmss"/>
+ 
+<!-- the root configuration debug="true" only affect the status data output -->
+  <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+    <!-- encoders are assigned the type
+         ch.qos.logback.classic.encoder.PatternLayoutEncoder by default -->
+    <encoder>
+      <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS}-4relative [%thread] %-5level %logger{35} - %msg%n</pattern>
+    </encoder>
+  </appender>
+  <appender name="FILE" class="ch.qos.logback.core.FileAppender">
+    <file>d:/temp/logs/ckpcs/ckpcs_${bySecond}.log</file><!-- 文件只要路径存在，文件名给logback自己创建 -->
+
+    <encoder>
+      <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS}-4relative [%thread] %-5level %logger{35} - %msg%n</pattern>
+    </encoder>
+  </appender>
+  
+  <appender name="DAYROLLERFILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+    <file>logFile0.log</file>
+    <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+      <!-- daily rollover -->
+      <fileNamePattern>d:/temp/logs/ckpcs/dao_%d{yyyy-MM-dd_HH-mm}.%i.log</fileNamePattern>
+      <!-- keep 5 minutes worth of history -->
+      <maxHistory>5</maxHistory>
+      <timeBasedFileNamingAndTriggeringPolicy     class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+        <maxFileSize>5MB</maxFileSize>  
+        <totalSizeCap>50MB</totalSizeCap> 
+      </timeBasedFileNamingAndTriggeringPolicy>  
+    </rollingPolicy>
+
+    <encoder>
+      <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS}-4relative [%thread] %-5level %logger{35} - %msg%n</pattern>
+    </encoder>
+  </appender> 
+  
+  <appender name="CONTROLLFILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+    <file>controller.log</file>
+    <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+      <!-- daily rollover -->
+      <fileNamePattern>d:/temp/logs/ckpcs/controller_%d{yyyy-MM-dd_HH}.%i.log</fileNamePattern>
+      <!-- keep 24 worth of history -->
+      <maxHistory>24</maxHistory>
+      <timeBasedFileNamingAndTriggeringPolicy     class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+        <maxFileSize>5MB</maxFileSize>  
+        <totalSizeCap>2GB</totalSizeCap> 
+      </timeBasedFileNamingAndTriggeringPolicy>  
+    </rollingPolicy>
+
+    <encoder>
+      <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS}-4relative [%thread] %-5level %logger{35} - %msg%n</pattern>
+    </encoder>
+  </appender> 
+  
+   <appender name="MESDAYROLLERFILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+    <file>logFile1.log</file>
+    <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+      <!-- daily rollover -->
+       <fileNamePattern>d:/temp/logs/ckpcs/mes_%d{yyyy-MM-dd_HH-mm}.%i.log</fileNamePattern>  
+      <!--  <fileNamePattern>/Users/raohanmin/Documents/temp/ckpcs/mes_%d{yyyy-MM-dd_HH-mm}.%i.log</fileNamePattern> 
+     -->  <!-- keep 5 minutes worth of history -->
+      <maxHistory>48</maxHistory>
+      <timeBasedFileNamingAndTriggeringPolicy     class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+        <maxFileSize>5MB</maxFileSize>  
+        <totalSizeCap>2048MB</totalSizeCap> 
+      </timeBasedFileNamingAndTriggeringPolicy>  
+    </rollingPolicy>
+
+    <encoder>
+      <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS}-4relative [%thread] %-5level %logger{35} - %msg%n</pattern>
+    </encoder>
+  </appender> 
+  
+    <appender name="exportToGYFile" class="ch.qos.logback.core.rolling.RollingFileAppender">
+    <file>qclog.log</file>
+    <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+      <!-- daily rollover -->
+      <fileNamePattern>d:/temp/logs/ckpcs/qc_%d{yyyy-MM-dd_HH-mm}.%i.log</fileNamePattern>
+      <!-- keep 5 minutes worth of history -->
+      <maxHistory>5</maxHistory>
+      <timeBasedFileNamingAndTriggeringPolicy     class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+        <maxFileSize>5MB</maxFileSize>  
+        <totalSizeCap>500MB</totalSizeCap> 
+      </timeBasedFileNamingAndTriggeringPolicy>  
+    </rollingPolicy>
+
+    <encoder>
+      <pattern>%-4relative [%thread] %-5level %logger{35} - %msg%n</pattern>
+    </encoder>
+  </appender> 
+  
+  <!--  additivity="false" ,不向root 传递 ，不会打印出同样记录两条-->
+  <logger name="controllerLogger" level="DEBUG" additivity="false">
+     <appender-ref ref="CONTROLLFILE" />
+   </logger>  
+   <logger name="MESLogger" level="DEBUG" additivity="false">
+     <appender-ref ref="MESDAYROLLERFILE" />
+   </logger>  
+  <logger name="daoLogger" level="DEBUG"  additivity="false">
+     <appender-ref ref="DAYROLLERFILE" />
+  </logger>
+  <logger name="exportToGYLogger" level="DEBUG" additivity="false">
+     <appender-ref ref="exportToGYFile" />
+   </logger>  
+   <root level="ERROR">
+    <appender-ref ref="DAYROLLERFILE" />
+  </root> 
+</configuration>

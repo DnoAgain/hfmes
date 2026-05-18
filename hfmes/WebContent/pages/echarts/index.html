@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>西门子S8</title>
+        <link rel="stylesheet" href="css/index.css">
+    </head>
+    <body>
+        <header>
+            <h1>抽屉产线看板</h1>
+            <div class="showTime"></div>
+            <div class="logo">
+                <img src="./images/ximenzi.png" alt="logo">
+            </div>
+            <div class="fulllook" id="topFullScreenTxt" onclick="validateFullScreen()">全屏显示</div>
+        </header>
+        <section class="mainbox">
+            <div class="colum">
+                <div class="panel bar">
+                    <h2>当月产量信息</h2>
+                    <div class="monthproductbox">
+                        <div class="chart0">
+                            <h3>当月产量</h3>
+                            <h4>1222</h4>
+                        </div>
+                        <div class="chart0">
+                            <div class="chart"></div>
+                        </div>
+                        <div class="chart0">
+                            <h3>待完成</h3>
+                            <h4>123</h4>
+                        </div>
+                    </div>
+                    
+                    <div class="panel-footer"></div> 
+                </div>
+                <div class="panel line">
+                    <h2>当月抽屉合格率</h2>
+                    <div class="chart"></div>
+                    <div class="panel-footer"></div> 
+                </div>
+                <div class="panel pie">
+                    <h2>当月质检关注项</h2>
+                    <div class="chart"></div>
+                    <div class="panel-footer"></div> 
+                </div>
+            </div>
+            <div class="colum">
+                <div class="no">
+                    <h2>生产数据统计</h2>
+                    <div class="chartproduce"></div>
+                </div>
+                <div class="maintable">
+                    <h2>本周生产数据</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>合同编号</th>
+                                <th>产品编号</th>
+                                <th>类别</th> 
+                                <th>开工时间</th>
+                                <th>客户名称</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>V00651/01.14.02</td>
+                                <td>61665185/3006/001</td>
+                                <td>8PT</td>
+                                <td>2023-10-23 13:46:48.918</td>
+                                <td>深圳液化天然气应急调峰站项目</td>
+                            </tr>
+                            <tr>
+                                <td>V00651/01.14.02</td>
+                                <td>61665185/3005/001</td>
+                                <td>8PT</td>
+                                <td>2023-10-23 13:46:10.974</td>
+                                <td>深圳液化天然气应急调峰站项目</td>
+                            </tr>
+                            <tr>
+                                <td>V00651/01.14.02</td>
+                                <td>61665185/3005/001</td>
+                                <td>8PT</td>
+                                <td>2023-10-23 13:45:55.802</td>
+                                <td>深圳液化天然气应急调峰站项目</td>
+                            </tr>
+                            <tr>
+                                <td>V00651/01.14.02</td>
+                                <td>61665185/3003/001</td>
+                                <td>8PT</td>
+                                <td>2023-10-23 13:45:38.027</td>
+                                <td>深圳液化天然气应急调峰站项目</td>
+                            </tr>
+                            <tr>
+                                <td>V00651/01.14.02</td>
+                                <td>61665185/3002/001</td>
+                                <td>8PT</td>
+                                <td>2023-10-23 13:45:19.305</td>
+                                <td>深圳液化天然气应急调峰站项目</td>
+                            </tr>
+                            <tr>
+                                <td>V00651/01.14.02</td>
+                                <td>61665185/3001/001</td>
+                                <td>8PT</td>
+                                <td>2023-10-23 13:44:57.287</td>
+                                <td>深圳液化天然气应急调峰站项目</td>
+                            </tr>
+                            <tr>
+                                <td>V00637/01.14.02</td>
+                                <td>61629688/3009/001</td>
+                                <td>8PT</td>
+                                <td>2023-10-23 13:49:44.242</td>
+                                <td>瓦克化学（张家港）</td>
+                            </tr>
+                            <tr>
+                                <td>V00637/01.14.02</td>
+                                <td>61629688/3008/001</td>
+                                <td>8PT</td>
+                                <td>2023-10-23 13:49:27.525</td>
+                                <td>瓦克化学（张家港）</td>
+                            </tr>
+                            </tbody>
+                    </table>
+                    <div class="maintable-footer"></div> 
+                </div>
+            </div>
+            <div class="colum">
+                <div class="panel bar2">
+                    <h2>今日工序平均效率</h2>
+                    <div class="chart"></div>
+                    <div class="panel-footer"></div> 
+                </div>
+                <div class="panel">
+                    <h2>今日产量数量汇总</h2>
+                    <div class="productsum">
+                        <div class="no1">
+                          <ul>
+                            <li>今日上线产品数</li>
+                            <li>今日下线产品数</li>
+                            <li>在线产品数</li>
+                            <li>在线托盘数</li>
+                          </ul>
+                        </div>
+                        <div class="no2">
+                          <ul>
+                            <li>233</li>
+                            <li>222</li>
+                            <li>54</li>
+                            <li>53</li>
+                          </ul>
+                        </div>
+                    </div>
+                    <div class="panel-footer"></div> 
+                </div>
+                <div class="panel pao">
+                    <h2>今日关注人员</h2>
+                    <div class="chart"></div>
+                    <div class="panel-footer"></div> 
+                </div>
+            </div>
+        </section>
+        
+        <script src="js/flexible.js"></script>
+        <script src="js/echarts.min.js"></script>
+        <script src="js/jquery.js"></script>
+        <script src="js/index1.js"></script>
+    </body>
+
+
+<script>
+    var t = null;
+    t = setTimeout(time, 1000); //开始运行
+    function time() {
+        clearTimeout(t); //清除定时器
+        dt = new Date();
+        var y = dt.getFullYear();
+        var mt = dt.getMonth() + 1;
+        var day = dt.getDate();
+        var h = dt.getHours(); //获取时
+        var m = dt.getMinutes(); //获取分
+        var s = dt.getSeconds(); //获取秒
+        document.querySelector(".showTime").innerHTML =
+        "当前时间：" +
+        y +
+        "年" +
+        mt +
+        "月" +
+        day +
+        "日-" +
+        h +
+        "时" +
+        m +
+        "分" +
+        s +
+        "秒";
+        t = setTimeout(time, 1000); //设定定时器，循环运行
+    }
+</script>
+<script>
+			
+var topFullScreen=true;
+
+
+function validateFullScreen(){
+    if(topFullScreen){
+        exitFullscreen();
+        $("#topFullScreenTxt").text("全屏显示");
+        topFullScreen=false;
+    }else{
+        
+        setTOPFullScreen();
+        $("#topFullScreenTxt").text("退出全屏");
+        topFullScreen=true;
+    }
+}
+function setTOPFullScreen(){
+    
+    var docElm = document.documentElement;
+//W3C  
+if (docElm.requestFullscreen) {  
+    docElm.requestFullscreen();  
+}
+//FireFox  
+else if (docElm.mozRequestFullScreen) {  
+    docElm.mozRequestFullScreen();  
+}
+//Chrome等  
+else if (docElm.webkitRequestFullScreen) {  
+    docElm.webkitRequestFullScreen();  
+}
+//IE11
+else if (elem.msRequestFullscreen) {
+    elem.msRequestFullscreen();
+}
+}
+function exitFullscreen(){
+
+    if (document.exitFullscreen) {  
+        document.exitFullscreen();  
+    }  
+    else if (document.mozCancelFullScreen) {  
+        document.mozCancelFullScreen();  
+    }  
+    else if (document.webkitCancelFullScreen) {  
+        document.webkitCancelFullScreen();  
+    }
+    else if (document.msExitFullscreen) {
+            document.msExitFullscreen();
+    }
+}
+</script>
+</html>

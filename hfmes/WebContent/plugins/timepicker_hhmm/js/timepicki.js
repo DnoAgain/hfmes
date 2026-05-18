@@ -1,0 +1,193 @@
+/* 
+ * Author: senthil
+ * plugin: timepicker
+ */
+(function ( $ ) {
+
+    $.fn.timepicki = function(options) {
+    	
+        var defaults = {
+        		initHour: (new Date()).getHours(),
+        		initMinute:(new Date()).getMinutes()
+        };
+        
+        
+        var settings = $.extend( {}, defaults, options );
+       
+       
+        
+        return this.each( function() {
+           
+            var ele = $(this);
+            var ele_hei = ele.outerHeight();
+            var ele_lef = ele.position().left;
+            ele_hei +=10;
+            $(ele).wrap("<div class='time_pick'>");
+            var ele_par = $(this).parents(".time_pick");
+            ele_par.append("<div class='timepicker_wrap'><div class='arrow_top'></div><div class='time'><div class='timeprev'></div><div class='ti_tx'></div><div class='timenext'></div></div><div class='mins'><div class='timeprev'></div><div class='mi_tx'></div><div class='timenext'></div></div></div></div>");
+            var ele_next = $(this).next(".timepicker_wrap");
+            var ele_next_all_child = ele_next.find("div");
+            ele_next.css({ "top": ele_hei+"px", "left": ele_lef+"px"});
+            $(document).on( "click",function(event) {
+                if(!$(event.target).is(ele_next))
+                    {
+                        if(!$(event.target).is(ele))
+                            {
+                                var tim = ele_next.find(".ti_tx").html();
+                                var mini = ele_next.find(".mi_tx").text();
+                                var meri = ele_next.find(".mer_tx").text();
+                                if(tim.length !=0 && mini.length !=0 )
+                                {
+                                    ele.val(tim+":"+mini);
+                                }
+                                if(!$(event.target).is(ele_next)&&!$(event.target).is(ele_next_all_child))
+                                {
+                                   ele_next.fadeOut(); 
+                                }
+                            }
+                            else{
+                                set_date();
+                                ele_next.fadeIn();  
+                            }
+                    }
+            });
+            function set_date()
+            {
+               // var d = new Date();
+               // var ti = d.getHours();
+              //  var mi = d.getMinutes();
+               // alert(settings.initHour +","+settings.initMinute);
+                
+                var ti= settings.initHour;
+                var mi= settings.initMinute;
+                
+                var mer = "AM";
+                if (24 < ti) {
+                    ti -= 24;
+                    
+                }
+                //console.log(ele_next);
+                if(ti<10)
+                    {
+                        ele_next.find(".ti_tx").text("0"+ti);
+                    }
+                    else{
+                        ele_next.find(".ti_tx").text(ti);
+                    }
+                if(mi<10)
+                    {
+                        ele_next.find(".mi_tx").text("0"+mi);
+                    }
+                    else{
+                        ele_next.find(".mi_tx").text(mi);
+                    }
+                
+            }
+                
+                
+                var cur_next = ele_next.find(".timenext");
+                var cur_prev = ele_next.find(".timeprev");
+                
+                
+            $(cur_prev).add(cur_next).on("click", function () {
+                //console.log("click");
+                var cur_ele = $(this);
+                var cur_cli = null;
+                var ele_st = 0;
+                var ele_en = 0;
+                if (cur_ele.parent().attr("class") == "time") {
+                    //alert("time");
+                    cur_cli = "time";
+                    ele_en = 24;
+                    var cur_time = null;
+                    cur_time = ele_next.find("." + cur_cli + " .ti_tx").text();
+                    cur_time = parseInt(cur_time);
+                    //console.log(ele_next.find("." + cur_cli + " .ti_tx"));
+                    if (cur_ele.attr("class") == "timenext") {
+                        //alert("nex");
+                        if (cur_time == 23) {
+                            ele_next.find("." + cur_cli + " .ti_tx").text("00");
+                        } 
+                        else {
+                            cur_time++;
+
+                            if(cur_time<10)
+                            {
+                            ele_next.find("." + cur_cli + " .ti_tx").text("0"+cur_time);
+                            }
+                            else{
+                            ele_next.find("." + cur_cli + " .ti_tx").text(cur_time);
+                            }
+                        }
+
+                    } 
+                    else {
+                        if (cur_time == 1) {
+                            ele_next.find("." + cur_cli + " .ti_tx").text("00");
+                        } else if (cur_time==0){
+                        	ele_next.find("." + cur_cli + " .ti_tx").text("23");
+                        } else {
+                            cur_time--;
+                            if(cur_time<10)
+                            {
+                            ele_next.find("." + cur_cli + " .ti_tx").text("0"+cur_time);
+                            }
+                            else{
+                            ele_next.find("." + cur_cli + " .ti_tx").text(cur_time);
+                            }
+                        }
+                    }
+
+                } 
+               else if (cur_ele.parent().attr("class") == "mins") {
+                    //alert("mins");
+                    cur_cli = "mins";
+                    ele_en = 59;
+                    var cur_mins = null;
+                    cur_mins = ele_next.find("." + cur_cli + " .mi_tx").text();
+                    cur_mins = parseInt(cur_mins);
+                    if (cur_ele.attr("class") == "timenext") {
+                        //alert("nex");
+                        if (cur_mins == 59) {
+                            ele_next.find("." + cur_cli + " .mi_tx").text("00");
+                        } else {
+                            cur_mins++;
+                                           if(cur_mins<10)
+                            {
+                            ele_next.find("." + cur_cli + " .mi_tx").text("0"+cur_mins);
+                            }
+                            else{
+                            ele_next.find("." + cur_cli + " .mi_tx").text(cur_mins);
+                            }
+                        }
+                    } 
+                    else {
+           
+                        if (cur_mins == 0) {
+                           ele_next.find("." + cur_cli + " .mi_tx").text(59);
+                        }
+                       else {
+                           cur_mins--;
+
+                           if(cur_mins<10)
+                           {
+                           ele_next.find("." + cur_cli + " .mi_tx").text("0"+cur_mins);
+                           }
+                           else{
+                           ele_next.find("." + cur_cli + " .mi_tx").text(cur_mins);
+                           }
+
+                       }
+
+                   }
+                } 
+                
+
+
+            });
+            
+        });
+    };
+ 
+}( jQuery ));
+

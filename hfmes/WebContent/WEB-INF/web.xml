@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd" version="3.1">
+  <context-param>
+    <param-name>contextConfigLocation</param-name>
+    <param-value>classpath:/spring/*.xml     /WEB-INF/springmvc-servlet.xml  /WEB-INF/tvdemo-servlet.xml  /WEB-INF/caddemo-servlet.xml  /WEB-INF/mes-servlet.xml </param-value>
+    
+    <!-- <param-value>classpath:/spring/*.xml     /WEB-INF/springmvc-servlet.xml   </param-value> -->
+  </context-param>
+  <context-param>
+    <param-name>context-root</param-name>
+    <param-value>cjpcs </param-value>
+    
+    <!-- <param-value>classpath:/spring/*.xml     /WEB-INF/springmvc-servlet.xml   </param-value> -->
+  </context-param>
+  <welcome-file-list>
+    <welcome-file>admin/login.ef</welcome-file>
+  </welcome-file-list>
+   <listener>
+	   <listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
+    </listener> 
+  <!-- <listener>
+    
+    <listener-class>
+            org.springframework.web.context.ContextLoaderListener
+        </listener-class>
+  </listener> -->
+  <servlet>
+    <servlet-name>RandCodeImage</servlet-name>
+    <servlet-class>com.proiot.web.RandomCodeServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>RandCodeImage</servlet-name>
+    <url-pattern>/randCodeImage</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <servlet-name>springmvc</servlet-name>
+    <servlet-class>
+            org.springframework.web.servlet.DispatcherServlet
+        </servlet-class>
+    <load-on-startup>3</load-on-startup>
+  </servlet>
+  <servlet>
+    <servlet-name>tvdemo</servlet-name>
+    <servlet-class>
+            org.springframework.web.servlet.DispatcherServlet
+        </servlet-class>
+    <load-on-startup>3</load-on-startup>
+  </servlet>
+  <servlet>
+    <servlet-name>caddemo</servlet-name>
+    <servlet-class>
+            org.springframework.web.servlet.DispatcherServlet
+        </servlet-class>
+    <load-on-startup>3</load-on-startup>
+  </servlet>
+   <servlet>
+    <servlet-name>mes</servlet-name>
+    <servlet-class>
+            org.springframework.web.servlet.DispatcherServlet
+        </servlet-class>
+    <load-on-startup>3</load-on-startup>
+  </servlet>
+  <servlet>
+    <servlet-name>ViewStatusMessages</servlet-name>
+    <servlet-class>ch.qos.logback.classic.ViewStatusMessagesServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ViewStatusMessages</servlet-name>
+    <url-pattern>/lbClassicStatus</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>springmvc</servlet-name>
+    <url-pattern>*.ef</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>springmvc</servlet-name>
+    <url-pattern>*.ad</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>tvdemo</servlet-name>
+    <url-pattern>*.tv</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>caddemo</servlet-name>
+    <url-pattern>*.m</url-pattern>
+  </servlet-mapping>
+   <servlet-mapping>
+  <servlet-name>mes</servlet-name>
+   
+    <url-pattern>/api/mes/ProductionProcessing/GetProductionordersynchronizationinterface</url-pattern>
+     <url-pattern>/api/mes/ProductionProcessing/GetProductionordersynchronizationinterface1</url-pattern>
+  </servlet-mapping>
+  <error-page>
+    <error-code>400</error-code>
+    <location>/pages/exception/400.html</location>
+  </error-page>
+  <error-page>
+    <error-code>403</error-code>
+    <location>/pages/exception/403.html</location>
+  </error-page>
+  <error-page>
+    <error-code>404</error-code>
+    <location>/pages/exception/404.html</location>
+  </error-page>
+  <error-page>
+    <error-code>500</error-code>
+    <location>/pages/exception/500.html</location>
+  </error-page>
+  <filter>
+    <filter-name>openSessionInViewFilter</filter-name>
+    <filter-class>org.springframework.orm.hibernate5.support.OpenSessionInViewFilter</filter-class>
+  </filter>
+  <filter>
+    <filter-name>encodingFilter</filter-name>
+    <filter-class>org.springframework.web.filter.CharacterEncodingFilter </filter-class>
+    <init-param>
+      <param-name>encoding</param-name>
+      <param-value>utf8</param-value>
+    </init-param>
+  </filter>
+  <filter>
+    <filter-name>SessionFilter</filter-name>
+    <filter-class>com.proiot.web.filter.SessionFilter</filter-class>
+  </filter>
+ 
+ 
+
+  <filter-mapping>
+    <filter-name>encodingFilter</filter-name>
+    <url-pattern>*</url-pattern>
+  </filter-mapping>
+  <!-- -.ad 从ipad， android上来的不需要用户验证 -->
+  <filter-mapping>
+    <filter-name>SessionFilter</filter-name>
+    <url-pattern>*.ef</url-pattern>
+  </filter-mapping>
+</web-app>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD//EN"
+		"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping auto-import="true" default-lazy="false">
+	<class name="com.proiot.login.domain.User" table="ems_user">
+		<id name="userId" column="user_id" type="integer">
+			<generator class="assigned" />
+		</id>
+		<property name="userCode" column="user_code" type="string" />
+		<property name="userNameCN" column="user_name_cn" type="string"/>
+		<property name="password" column="password" type="string"  />
+		<property name="lastVisit" column="last_visit" type="date" />
+		<property name="lastIp" column="last_ip" type="string"  />
+	</class>
+</hibernate-mapping>
